@@ -1,29 +1,30 @@
-# Spanzuratoarea
 
-## Descriere
-"Spanzuratoarea" este un joc clasic realizat în Java. Acest proiect reprezintă o interpretare digitală a jocului tradițional, oferind o experiență interactivă și educativă.
+# 🪢 Spanzuratoarea
 
-## Imagini din Joc
+## 📄 Description
+"Spanzuratoarea" is a classic hangman game implemented in Java. This project is a digital interpretation of the traditional game, providing an interactive and educational experience.
 
-![Imagine Joc 1](https://i.imgur.com/ruhhdxj.png)
-![Imagine Joc 2](https://i.imgur.com/hWgjzFp.png)
-![Imagine Joc 3](https://i.imgur.com/wmazQ3h.png)
-![Imagine Joc 4](https://i.imgur.com/W83rnxY.png)
+## 🎮 Game Screenshots
 
-## Cum să Joci
-- Jocul este simplu: ghicește cuvântul ascuns prin alegerea literelor.
-- Fiecare greșeală te apropie de a fi "spânzurat".
-- Scopul este să ghicești cuvântul înainte de a rămâne fără încercări.
+![Game Image 1](https://i.imgur.com/ruhhdxj.png)
+![Game Image 2](https://i.imgur.com/hWgjzFp.png)
+![Game Image 3](https://i.imgur.com/wmazQ3h.png)
+![Game Image 4](https://i.imgur.com/W83rnxY.png)
 
-## Instalare și Rulare
-Asigură-te că ai Java instalat pe sistemul tău.
-1. Clonează acest repository.
-2. Deschide terminalul și navighează către directorul proiectului.
-3. Rulează din folderul `src/` `Principal.Java`
-5. Introdu datele de logare: user: tesla și parola: modelx
+## 🎲 How to Play
+- The game is simple: guess the hidden word by choosing letters.
+- Each mistake brings you closer to being "hanged."
+- The goal is to guess the word before running out of attempts.
 
-## Contribuții
-Contribuțiile la acest proiect sunt binevenite! Dacă ai sugestii de îmbunătățire sau vrei să adaugi noi funcționalități, te rog să deschizi un issue sau să trimiti un pull request.
+## 🚀 Installation and Running
+Make sure you have Java installed on your system.
+1. Clone this repository.
+2. Open a terminal and navigate to the project directory.
+3. Run `Principal.java` from the `src/` folder.
+4. Use the following login credentials: **username**: `tesla` and **password**: `modelx`
 
-## Licență
-Acest proiect este distribuit sub licența MIT.
+## 🤝 Contributions
+Contributions to this project are welcome! If you have suggestions for improvements or want to add new features, please open an issue or submit a pull request.
+
+## 📄 License
+This project is distributed under the MIT License.
